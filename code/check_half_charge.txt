@@ -1,0 +1,32 @@
+edge probability 0.2500000000000049 g^2 = 0.3498365871973426
+AA      n=  4  exact +0.233583572 (imag 3e-17)  formula +0.233949826  ratio 0.998434
+AA      n=  8  exact +0.165366614 (imag 1e-16)  formula +0.165427508  ratio 0.999632
+AA      n= 16  exact +0.116964339 (imag 2e-16)  formula +0.116974913  ratio 0.999910
+AB      n=  4  exact +0.157754185 (imag 2e-17)  formula +0.157647574  ratio 1.000676
+AB      n=  8  exact +0.114157776 (imag 2e-17)  formula +0.114139653  ratio 1.000159
+AB      n= 16  exact +0.081698652 (imag 6e-17)  formula +0.081695786  ratio 1.000035
+AD      n=  4  exact -0.000000000 (imag 7e-17)  formula +0.000000000  ratio nan
+AD      n=  8  exact -0.000000000 (imag 8e-17)  formula +0.000000000  ratio nan
+AD      n= 16  exact -0.000000000 (imag 1e-16)  formula +0.000000000  ratio nan
+AAAA    n=  4  exact +0.068966432 (imag 3e-18)  formula +0.068846378  ratio 1.001744
+AAAA    n=  8  exact +0.034433215 (imag 2e-18)  formula +0.034423189  ratio 1.000291
+AAAA    n= 16  exact +0.017212727 (imag 3e-17)  formula +0.017211594  ratio 1.000066
+AADD    n=  4  exact +0.035313332 (imag 4e-17)  formula +0.035099995  ratio 1.006078
+AADD    n=  8  exact +0.017184068 (imag 4e-17)  formula +0.017156672  ratio 1.001597
+AADD    n= 16  exact +0.008482585 (imag 4e-17)  formula +0.008478997  ratio 1.000423
+ADAD    n=  4  exact +0.035313332 (imag 6e-17)  formula +0.035099995  ratio 1.006078
+ADAD    n=  8  exact +0.017184068 (imag 5e-17)  formula +0.017156672  ratio 1.001597
+ADAD    n= 16  exact +0.008482585 (imag 8e-17)  formula +0.008478997  ratio 1.000423
+ABDC    n=  4  exact -0.016244384 (imag 4e-17)  formula -0.016009180  ratio 1.014692
+ABDC    n=  8  exact -0.007979500 (imag 3e-17)  formula -0.007946736  ratio 1.004123
+ABDC    n= 16  exact -0.003969989 (imag 3e-17)  formula -0.003965620  ratio 1.001102
+BBCA    n=  4  exact +0.025278185 (imag 3e-17)  formula +0.025155148  ratio 1.004891
+BBCA    n=  8  exact +0.012252266 (imag 2e-17)  formula +0.012238632  ratio 1.001114
+BBCA    n= 16  exact +0.006027060 (imag 2e-17)  formula +0.006025388  ratio 1.000278
+AAAAAA  n=  4  exact +0.024104275 (imag 5e-18)  formula +0.024143421  ratio 0.998379
+AAAAAA  n=  8  exact +0.008531014 (imag 3e-18)  formula +0.008535988  ratio 0.999417
+AAAAAA  n= 16  exact +0.003017464 (imag 7e-18)  formula +0.003017928  ratio 0.999846
+adjacent-class identity E[Y(c)A(v)] = s1 s2/sqrt2
+(1, 0) (4, 2) 0.25801227546561084 0.2580122754656108
+(1, 0) (6, 6) 0.1762602124371815 0.17626021243717518
+(0, 1) (4, 6) 0.194673441274019 0.19467344127402672
