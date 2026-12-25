@@ -1,5 +1,7 @@
 # Phases of the square-grid dimer height: the endpoint charge and separated faces
 
+Zenodo: [doi:10.5281/zenodo.25565615](https://doi.org/10.5281/zenodo.25565615) (all versions).
+
 Yitzchak Shmalo
 
 Let h be the height function of the uniform dimer model on the square grid, in the full plane with zero slope. Kenyon
