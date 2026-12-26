@@ -18,6 +18,6 @@ https://github.com/yspennstate/dimer-electric-correlators-imaginary-chaos.
 
 ## Contents
 
-- `paper.tex`, `paper.pdf`: the paper.
+- `paper.tex`, [`paper.pdf`](paper.pdf): the paper.
 - `code/check_half_charge.py`: correlations at s = 1/2 from the full-plane inverse Kasteleyn matrix, compared with the
   formulas of the paper (Python 3 with NumPy). `code/check_half_charge.txt` is its output.
